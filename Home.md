@@ -8,6 +8,7 @@ and open the tenplate in the door.
           <meta charset="UTF-8">
           <meta name="viewport" content="width=device-width, initial-scale=1.0">
 		  <div class="tiedote">
+                  <div class="text">
 		  <link src="css/ani.css" rel="stylesheet" >
 		 
 	 </head>
