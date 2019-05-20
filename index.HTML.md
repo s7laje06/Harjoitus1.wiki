@@ -11,7 +11,7 @@ and open the tenplate in the door.
                   <div class="text">
 		  <link src="css/ani.css" rel="stylesheet" >
 		 
-	 </head>
+	 
    <body> 
 		  <p>Anna sähköpostiosoiteesi, niin laitamme sulle runsaasti roskapostia!</p>
 		  <input type="text" placeholder="sähköpostiosoite" class="teksti" id="spostiKentta">
